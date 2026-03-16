@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "181817439095",
+    "firebase_url": "https://grocerystore-7a9a1-default-rtdb.firebaseio.com",
+    "project_id": "grocerystore-7a9a1",
+    "storage_bucket": "grocerystore-7a9a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181817439095:android:fc117be52865a2dea6a772",
+        "android_client_info": {
+          "package_name": "com.example.niket.grocerystore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSG-cZGCmTq3eVxDrAxqp1y0M1AIA8fJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
